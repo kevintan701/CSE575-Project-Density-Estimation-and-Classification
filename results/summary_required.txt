@@ -1,0 +1,44 @@
+Density Estimation and Classification Project
+CSE 575 Statistical Machine Learning
+Author: Yuntao(Kevin) Tan
+============================================================
+
+Experiment Results (Digits 7 and 8 Only)
+============================================================
+
+Training samples: 12116
+  - Digit 7: 6265
+  - Digit 8: 5851
+Test samples: 2002
+  - Digit 7: 1028
+  - Digit 8: 974
+
+Feature Extraction:
+  Feature 1: Mean of all pixel values
+  Feature 2: Standard deviation of all pixel values
+
+Naive Bayes Results (2D Gaussian):
+  Training Accuracy: 0.7485
+  Test Accuracy: 0.7522
+  Test Accuracy for digit 7: 0.9183
+  Test Accuracy for digit 8: 0.5770
+  Training Time: 0.0009 seconds
+  Estimated Parameters:
+    Class 7 - Prior: 0.517085
+    Class 7 - Mean: [0.114528, 0.287556]
+    Class 7 - Covariance: [[0.000939, 0.001154], [0.001154, 0.001461]]
+    Class 8 - Prior: 0.482915
+    Class 8 - Mean: [0.150156, 0.320476]
+    Class 8 - Covariance: [[0.001494, 0.001514], [0.001514, 0.001598]]
+
+Binary Logistic Regression Results (Gradient Ascent):
+  Training Accuracy: 0.7994
+  Test Accuracy: 0.8027
+  Test Accuracy for digit 7: 0.8298
+  Test Accuracy for digit 8: 0.7741
+  Training Time: 7.7045 seconds
+  Learned Parameters:
+    Weights: [9.424228, -7.497393]
+    Bias: 0.375222
+    Final Log-Likelihood: -5639.921096
+    Iterations: 3426
